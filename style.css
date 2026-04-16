@@ -1,0 +1,70 @@
+body {
+    background-color: #1a1a2e;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    color: #fff;
+}
+
+.app-container {
+    background: #16213e;
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.form-tarefa {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+input { flex: 2; }
+select { flex: 1; cursor: pointer; }
+
+button {
+    background-color: #4ecca3;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: #1a1a2e;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+li {
+    background: #0f3460;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #4ecca3;
+}
+
+/* Status Concluído */
+.completed {
+    opacity: 0.6;
+    border-left-color: #888;
+}
+.completed .texto-tarefa {
+    text-decoration: line-through;
+}
+
+.priority-tag {
+    font-size: 11px;
+    padding: 3px 8px;
+    border-radius: 10px;
+    background: #444;
+    margin-left: 10px;
+}
