@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerenciador de Tarefas Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <h1>Lista de Tarefas</h1>
+        
+        <div class="form-tarefa">
+            <input type="text" id="taskInput" placeholder="Descrição da tarefa...">
+            
+            <select id="priorityInput">
+                <option value="Baixa">Baixa</option>
+                <option value="Média">Média</option>
+                <option value="Alta">Alta</option>
+            </select>
+            
+            <button onclick="addTask()">Cadastrar</button>
+        </div>
+
+        <ul id="taskList">
+            </ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
